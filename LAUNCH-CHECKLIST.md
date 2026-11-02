@@ -1,0 +1,39 @@
+# Ruy Lopez legal launch checklist
+
+Prepared 28 October 2026. Local materials are prepared; release approval is open.
+See [the shared checklist](../LAUNCH-CHECKLIST.md).
+
+## Prepared
+
+- Existing repository moved to `D:\Prosjekter\Legal\RuyLopez-legal`; history/remotes and public base URL preserved.
+- Public policy synchronized with the 26 October app policy, including public profiles.
+- Existing account-deletion page retained; support and draft terms added.
+
+## Data inventory and evidence
+
+| Data | Where / purpose | Source to recheck for the release |
+| --- | --- | --- |
+| Games, practice, settings and analysis | Local app storage; Android may back up app data | `RuyLopez/docs/PRIVACY.md` |
+| Anonymous session, chosen nickname, rated results/PGN and public-profile statistics | Online leaderboard and profile functions | `lib/features/online/player_profile.dart`, app privacy policy |
+| Tip/name reports | Moderation and explanation corrections | App policy and report code |
+| Optional usage counts | PostHog EU, off until opt-in | App policy and analytics implementation |
+| Crash reports | Sentry when configured | App policy and release configuration |
+
+## Resolve before launch
+
+- [ ] Confirm operator identity/contact address and complete applicable privacy rights/complaints information.
+- [ ] Confirm lawful bases for online play, reports, diagnostics, support and optional usage counts.
+- [ ] Verify provider contracts, data locations and international-transfer safeguards.
+- [ ] Verify the stated one-year analytics and 90-day crash retention in provider settings; define backup/log/support retention too.
+- [ ] Test account deletion online, offline/error handling, name-report de-identification, queued uploads and Android backup restoration. Confirm deleted data does not silently return.
+- [ ] Test the external deletion request, including ownership verification for a nickname-only account.
+- [ ] Check public-profile opt-out, leaderboard uploads, report text and analytics opt-in in the release. Keep `docs/PRIVACY.md`, public policy and in-app strings consistent.
+- [x] Complete the public-profile disclosure in all three policy copies: `supabase/migrations/0009_public_profiles.sql` and `lib/features/online/player_profile.dart` also expose joined month and recent-game timestamps. The current synchronized policies omit those fields; source review found this existing gap. Done 28 October: the app strings, `docs/PRIVACY.md` (RuyLopez `0c9f866`) and `privacy/index.md` name both.
+- [ ] Confirm target ages, child-directed/families positioning and content rating. Public nicknames require careful audience review.
+- [ ] Confirm GPL-3.0 corresponding source and Stockfish/other notices are supplied as required when distributing the APK; verify the promised public-source launch plan.
+- [ ] Review draft terms, set an effective date and publish approved pages.
+- [ ] Verify public HTTPS links and store disclosures against the signed release, then complete the shared checklist.
+
+## Release record
+
+Not yet launched or reviewed. Record app version, legal commit, URLs, date and reviewer here.

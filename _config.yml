@@ -1,5 +1,8 @@
 title: Ruy Lopez
-description: Privacy and account deletion for the Ruy Lopez chess app
+description: Privacy, account deletion and support for the Ruy Lopez chess app
 theme: jekyll-theme-minimal
 url: https://snickers-bar74.github.io
 baseurl: /RuyLopez-legal
+exclude:
+  - README.md
+  - LAUNCH-CHECKLIST.md

@@ -11,6 +11,8 @@ and a way to report tips or nicknames.
 
 - [Privacy policy](privacy/)
 - [Delete your account and data](delete-account/)
+- [Support](support/)
+- [Terms of use — pre-launch draft](terms/)
 - Contact: [jonathan@nullmening.org](mailto:jonathan@nullmening.org)
 
 This site contains legal and support information. The app source repository
