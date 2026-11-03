@@ -5,7 +5,7 @@ title: Ruy Lopez terms of use — draft
 
 # Ruy Lopez terms of use
 
-**Pre-launch draft, prepared 28 October 2026. These proposed terms have no
+**Pre-launch draft, updated 3 November 2026. These proposed terms have no
 effective date and must be reviewed before launch.**
 
 ## Operator and service
@@ -13,7 +13,22 @@ effective date and must be reviewed before launch.**
 Ruy Lopez is operated by Jonathan Berentsen in Norway. Contact
 [jonathan@nullmening.org](mailto:jonathan@nullmening.org). It is a chess learning
 app with offline play, coaching, practice and analysis, plus optional online
-leaderboard participation and reports.
+leaderboard participation and reports. The intended audience is age 16 and up.
+
+## Opening unlock — prepared Android product
+
+One bundled opening is free. A one-time Google Play non-consumable purchase
+unlocks the remaining bundled openings; it is not a subscription. The owner
+plans 99 NOK / USD 9.90, with the actual localized price shown by Google before
+purchase. Product/price setup and real store acceptance remain pending.
+
+Verified access works offline for up to 30 days, then needs a connection to
+Google Play and our verification service to refresh. Restore purchases uses the
+same Google Play account on another installation. Refunds/revocations can remove
+paid access; saved games and the free opening remain. Deleting app/account data
+does not cancel or refund a purchase or erase Google's transaction records.
+Use Google Play's purchase/refund support and contact the address above for
+app access problems. Mandatory consumer rights remain unaffected.
 
 ## Online participation
 

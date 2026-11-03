@@ -17,6 +17,11 @@ this phone. The app removes your account identifier from name reports you made;
 the reports stay until reviewed. Deletion cannot be undone. Uninstalling alone
 removes local app data and does not request deletion of an online account.
 
+Deletion also removes the local opening-unlock access record. It does not cancel
+or refund a Google Play purchase or erase Google's transaction records. Use
+**Restore purchases** in Settings with the same Google Play account to regain
+paid access after deletion or on another installation.
+
 If you cannot use the app, request deletion by emailing
 [jonathan@nullmening.org](mailto:jonathan@nullmening.org?subject=Ruy%20Lopez%20account%20deletion)
 with the subject **Ruy Lopez account deletion**. Include your leaderboard

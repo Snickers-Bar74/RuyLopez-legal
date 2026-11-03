@@ -5,7 +5,7 @@ title: Ruy Lopez privacy policy
 
 # Privacy Policy — Ruy Lopez
 
-**Last updated:** 2026-10-28
+**Last updated:** 2026-11-03
 **Contact:** jonathan@nullmening.org
 
 ---
@@ -43,6 +43,8 @@ including before you choose a nickname, and kept in the app's session on your ph
 identifies your online account and reports; it is not a hardware or advertising identifier.
 The app does not ask for a real name, email address or phone number.
 
+**Opening purchases.** One opening is free; the remaining openings use a one-time Google Play purchase. To verify or restore it, the app sends the store purchase token and a random installation identifier to our Supabase verification function using your anonymous session. The function checks the product and purchase state with Google Play and returns a signed access record. It does not save the purchase token or transaction in the app database. Google keeps its own payment and purchase records under its policies.
+
 **Tip reports.** If you report an explanation as incorrect, we receive the chess position,
 the explanation text, and any comment you add.
 
@@ -75,8 +77,8 @@ app sets Sentry not to collect default personal data or screenshots.
 ## What we do not collect
 
 No email addresses. No passwords. No real names. No phone numbers. No location. No contacts.
-No photos. No device identifiers or advertising IDs. No analytics beyond the optional
-counts above, and no tracking across apps or websites. No payment information — the app is free and has no purchases.
+No photos. No hardware identifiers or advertising IDs. No analytics beyond the optional
+counts above, and no tracking across apps or websites. No card or bank details reach the app or developer. Google Play processes the optional one-time opening unlock.
 
 **There is no advertising in this app, and no data is shared with advertisers or data
 brokers.** There are no advertising or analytics SDKs. The Supabase SDK provides the
@@ -97,13 +99,14 @@ Most of it:
 - Openings you made or copied yourself
 - Positions you saved to play from later
 - All settings
+- A random purchase-installation identifier and signed access record, if purchases are enabled
 
 Apart from rated results uploaded after joining the leaderboard, reports you choose to
 send, and the counts and crash reports above, the app stores this data locally.
 
 **Android device backup.** Depending on your device and backup settings, Android may
 include app data in a cloud backup (such as Google Drive) or a device-to-device transfer.
-This can include your game history, settings and saved account session. Ruy Lopez does
+This can include your game history, settings, saved account session and purchase access record. Ruy Lopez does
 not receive these system backups. Installing the app again or moving to another device
 may restore saved data. Uninstalling removes the app's local data; it does not delete a
 system backup or request deletion of an existing online account.
@@ -112,7 +115,7 @@ system backup or request deletion of an existing online account.
 
 ## Where data goes
 
-**Supabase** hosts the leaderboard database. They process data on our behalf as a service
+**Supabase** hosts the leaderboard database and purchase-verification function. They process data on our behalf as a service
 provider: <https://supabase.com/privacy>
 
 Connecting to the service also sends the network information needed for HTTPS, such as
@@ -126,7 +129,9 @@ location from the connection.
 **Sentry** receives crash reports and processes them on our behalf:
 <https://sentry.io/privacy/>.
 
-Both see the connection's IP address, which is needed to deliver the data.
+These services see the connection's IP address, which is needed to deliver the data.
+
+**Google Play** processes purchases, provides ownership information and receives purchase tokens from our verifier to check their status: <https://policies.google.com/privacy>. The app does not receive your card or bank details. Purchase verification also uses Supabase even without a public nickname.
 
 **Lichess** is **not** contacted by the app. Opening data is downloaded once by the
 developer during development and shipped inside the app. Playing does not send anything to
@@ -135,16 +140,16 @@ Lichess.
 **Stockfish** runs entirely on your phone. Your moves are never sent anywhere to be
 analysed.
 
-We do not sell data. We do not share it with anyone except the three providers above.
+We do not sell data. We do not share it with anyone except the providers above.
 
 ---
 
 ## Children
 
-The app is suitable for all ages and contains no advertising, no purchases and no
-communication between users.
+The intended audience is age 16 and up. There is no advertising or direct
+communication between users. The app offers an optional one-time purchase.
 
-Because nicknames appear publicly on a leaderboard, children should be advised not to use
+Because nicknames appear publicly on a leaderboard, players should avoid using
 their real name. Nicknames are filtered for offensive content, and anyone can report a
 tip or a name — a name by tapping it on the leaderboard.
 
@@ -157,10 +162,10 @@ record, contact us.
 
 **Delete your data.** Settings → *Delete my account and data*. This removes your
 leaderboard entry, your results and your nickname from the server, and erases everything
-stored on your phone. **It is immediate and cannot be undone.**
+stored on your phone. **It is immediate and cannot be undone.** Deletion also removes the local purchase access record. It does not cancel or refund a Google Play purchase or erase Google's transaction records. Use Restore purchases with the same Google Play account to regain access.
 
 **Play offline.** Games, coaching, practice and analysis work without an internet
-connection. Leaving your nickname blank keeps your results off the public leaderboard;
+connection. A verified paid unlock works offline for up to 30 days; reconnect to Google Play to refresh or restore access. Expiry keeps your games and the free opening. Leaving your nickname blank keeps your results off the public leaderboard;
 it does not disable anonymous sign-in, leaderboard reads or reports you choose to send.
 
 Choosing a nickname joins the public leaderboard. Withdraw your participation at any
@@ -175,7 +180,7 @@ Optional usage counts are kept for up to one year, and crash reports for up to 9
 Leaderboard entries are kept until you delete your account. Tip reports are kept until the
 tip is corrected, then deleted. Name reports are kept until they have been looked at, then
 deleted. Local data lives on your phone until you delete the account
-or uninstall the app.
+or uninstall the app. Purchase tokens pass through the verifier for a request and are not deliberately logged or stored by its code. Signed access records last at most 30 days and are kept locally until refreshed or deleted. Provider operational logs and Google transaction retention follow the respective service policies and configured retention.
 
 ---
 
