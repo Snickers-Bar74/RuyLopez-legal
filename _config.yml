@@ -6,3 +6,4 @@ baseurl: /RuyLopez-legal
 exclude:
   - README.md
   - LAUNCH-CHECKLIST.md
+  - drafts
