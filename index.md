@@ -13,7 +13,7 @@ and a way to report tips or nicknames.
 - [Delete your account and data](delete-account/)
 - [Support](support/)
 - [Terms of use — pre-launch draft](terms/)
-- Contact: [jonathan@nullmening.org](mailto:jonathan@nullmening.org)
+- Contact: [help@sidebit.eu](mailto:help@sidebit.eu)
 
 This site contains legal and support information. The app source repository
 remains private during development and is scheduled to become public with the

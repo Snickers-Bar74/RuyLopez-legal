@@ -11,7 +11,7 @@ effective date and must be reviewed before launch.**
 ## Operator and service
 
 Ruy Lopez is operated by Jonathan Berentsen in Norway. Contact
-[jonathan@nullmening.org](mailto:jonathan@nullmening.org). It is a chess learning
+[help@sidebit.eu](mailto:help@sidebit.eu). It is a chess learning
 app with offline play, coaching, practice and analysis, plus optional online
 leaderboard participation and reports. The intended audience is age 16 and up.
 

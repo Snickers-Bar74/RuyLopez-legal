@@ -5,8 +5,8 @@ title: Ruy Lopez privacy policy
 
 # Privacy Policy — Ruy Lopez
 
-**Last updated:** 2026-11-03
-**Contact:** jonathan@nullmening.org
+**Last updated:** 2026-11-22
+**Contact:** help@sidebit.eu
 
 ---
 
