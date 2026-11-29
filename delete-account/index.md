@@ -23,7 +23,7 @@ or refund a Google Play purchase or erase Google's transaction records. Use
 paid access after deletion or on another installation.
 
 If you cannot use the app, request deletion by emailing
-[help@sidebit.eu](mailto:help@sidebit.eu?subject=Ruy%20Lopez%20account%20deletion)
+[help@sidebit.no](mailto:help@sidebit.no?subject=Ruy%20Lopez%20account%20deletion)
 with the subject **Ruy Lopez account deletion**. Include your leaderboard
 nickname, if you chose one, and explain which record you want deleted. Do not
 send passwords or access tokens. We must verify ownership before deleting a

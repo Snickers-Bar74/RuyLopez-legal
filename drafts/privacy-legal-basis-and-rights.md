@@ -22,7 +22,7 @@ RL-14's key is provisioned.
 ## Proposed text: "Why we use it" (legal bases)
 
 Ruy Lopez is operated by **[confirm: Jonathan / Johnny Berentsen]**, Norway,
-who is the controller for the data below. Contact: help@sidebit.eu.
+who is the controller for the data below. Contact: help@sidebit.no.
 
 | Purpose | Data | Proposed legal basis (GDPR art. 6(1)) |
 | --- | --- | --- |

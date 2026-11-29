@@ -13,7 +13,7 @@ and a way to report tips or nicknames.
 - [Delete your account and data](delete-account/)
 - [Support](support/)
 - [Terms of use — pre-launch draft](terms/)
-- Contact: [help@sidebit.eu](mailto:help@sidebit.eu)
+- Contact: [help@sidebit.no](mailto:help@sidebit.no)
 
 This site contains legal and support information. The app source repository
 remains private during development and is scheduled to become public with the

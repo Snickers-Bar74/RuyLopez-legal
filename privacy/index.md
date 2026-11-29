@@ -6,7 +6,7 @@ title: Ruy Lopez privacy policy
 # Privacy Policy — Ruy Lopez
 
 **Last updated:** 2026-11-22
-**Contact:** help@sidebit.eu
+**Contact:** help@sidebit.no
 
 ---
 
@@ -43,7 +43,7 @@ including before you choose a nickname, and kept in the app's session on your ph
 identifies your online account and reports; it is not a hardware or advertising identifier.
 The app does not ask for a real name, email address or phone number.
 
-**Opening purchases.** One opening is free; the remaining openings use a one-time Google Play purchase. To verify or restore it, the app sends the store purchase token and a random installation identifier to our Supabase verification function using your anonymous session. The function checks the product and purchase state with Google Play and returns a signed access record. It does not save the purchase token or transaction in the app database. Google keeps its own payment and purchase records under its policies.
+**Opening purchases.** In builds with Google Play purchases enabled, one opening is free and the remaining openings use a one-time purchase. To verify or restore it, the app sends the store purchase token and a random installation identifier to our Supabase verification function using your anonymous session. The function checks the product and purchase state with Google Play and returns a signed access record. To prevent misuse, the verifier stores a hash of the token, the random installation identifier and the times the installation first and last verified the purchase. The verifier does not store the raw token or your payment details. Google keeps its own payment and purchase records under its policies.
 
 **Tip reports.** If you report an explanation as incorrect, we receive the chess position,
 the explanation text, and any comment you add.
@@ -180,7 +180,7 @@ Optional usage counts are kept for up to one year, and crash reports for up to 9
 Leaderboard entries are kept until you delete your account. Tip reports are kept until the
 tip is corrected, then deleted. Name reports are kept until they have been looked at, then
 deleted. Local data lives on your phone until you delete the account
-or uninstall the app. Purchase tokens pass through the verifier for a request and are not deliberately logged or stored by its code. Signed access records last at most 30 days and are kept locally until refreshed or deleted. Provider operational logs and Google transaction retention follow the respective service policies and configured retention.
+or uninstall the app. Purchase verification records are kept for 30 days after the installation last verified the purchase and are removed by an hourly cleanup job. They are keyed to the purchase and installation, so deleting an app account or uninstalling the app does not advance the cleanup date. Signed access records last at most 30 days and are kept locally until refreshed or deleted. Provider operational logs and Google transaction retention follow the respective service policies and configured retention.
 
 ---
 

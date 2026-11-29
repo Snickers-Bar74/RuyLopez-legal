@@ -5,7 +5,7 @@ title: Ruy Lopez support
 
 # Ruy Lopez support
 
-Email [help@sidebit.eu](mailto:help@sidebit.eu?subject=Ruy%20Lopez%20support)
+Email [help@sidebit.no](mailto:help@sidebit.no?subject=Ruy%20Lopez%20support)
 with the subject **Ruy Lopez support**. Include your app version, phone/OS,
 opening, bot, and steps that led to the issue. For a chess explanation, include
 the position or moves if you choose to share them. Do not send session tokens
